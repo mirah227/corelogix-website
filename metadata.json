@@ -1,0 +1,6 @@
+{
+  "name": "CORELOGIX — Store Smart. Move Easy.",
+  "description": "CORELOGIX provides reliable storage services, package handling, pickup & delivery, and moving assistance for students, individuals, and the general public.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

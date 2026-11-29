@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #D8B337;
+  --color-brand-cream: #FFFBEA;
+  --color-brand-soft: #FFF2B8;
+  --color-brand-charcoal: #292929;
+  --color-brand-white: #FFFFFF;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFBEA;
+    color: #292929;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* 3D Product Stage & Cardboard Box Perspective Utilities */
+.stage-3d {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.phone-chassis-shadow {
+  box-shadow:
+    0 35px 70px -15px rgba(41, 41, 41, 0.28),
+    0 15px 30px -10px rgba(41, 41, 41, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
+}
+
+.card-elevated {
+  box-shadow:
+    0 12px 32px -12px rgba(41, 41, 41, 0.08),
+    0 2px 6px -1px rgba(41, 41, 41, 0.04);
+}
+
+.card-elevated-hover {
+  box-shadow:
+    0 24px 48px -16px rgba(41, 41, 41, 0.14),
+    0 6px 14px -4px rgba(216, 179, 55, 0.18);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes floatSlowAlt {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, 8px, 0);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-float-slow-alt {
+  animation: floatSlowAlt 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-slow-alt {
+    animation: none;
+  }
+}
