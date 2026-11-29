@@ -91,25 +91,16 @@ export const Box3D: React.FC<Box3DProps> = ({
             <div className="absolute inset-0 bg-gradient-to-r from-white/25 via-transparent to-black/10" />
           </div>
 
-          {/* Subtle CORELOGIX Emblem Center Watermark Stamp */}
+          {/* Official CORELOGIX Brand Stamp on Cardboard Face */}
           {showEmblem && size >= 68 && (
-            <div className="flex items-center justify-center my-auto opacity-30">
-              <svg
-                viewBox="0 0 40 40"
-                fill="none"
-                style={{
-                  width: `${Math.round(size * 0.28)}px`,
-                  height: `${Math.round(size * 0.28)}px`,
-                }}
-              >
-                <path
-                  d="M27.5 11.2A11.5 11.5 0 1 0 27.5 28.8"
-                  stroke="#292929"
-                  strokeWidth="3.4"
-                  strokeLinecap="square"
-                />
-                <circle cx="20" cy="20" r="2.2" fill="#292929" />
-              </svg>
+            <div className="flex items-center justify-center my-auto px-1 opacity-75">
+              <img
+                src="/assets/corelogix-logo-box.png"
+                alt=""
+                aria-hidden="true"
+                className="w-[74%] h-auto object-contain select-none pointer-events-none"
+                draggable={false}
+              />
             </div>
           )}
 

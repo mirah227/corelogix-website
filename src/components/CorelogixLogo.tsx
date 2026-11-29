@@ -13,90 +13,42 @@ export const CorelogixLogo: React.FC<CorelogixLogoProps> = ({
   showWordmark = true,
   className = '',
 }) => {
-  const iconSizes = {
-    sm: 'w-7 h-7',
-    md: 'w-9 h-9',
-    lg: 'w-11 h-11',
+  const heightClasses = {
+    sm: 'h-5',
+    md: 'h-7 sm:h-8',
+    lg: 'h-9 sm:h-10',
   };
 
-  const textSizes = {
-    sm: 'text-base',
-    md: 'text-lg',
-    lg: 'text-xl',
+  const badgePadding = {
+    sm: 'px-2 py-1 rounded-lg',
+    md: 'px-3 py-1.5 rounded-xl',
+    lg: 'px-3.5 py-2 rounded-xl',
   };
 
-  const strokeClass =
-    variant === 'dark'
-      ? 'stroke-[#292929]'
-      : variant === 'light'
-      ? 'stroke-white'
-      : 'stroke-[#292929] dark:stroke-[#FFFBEA]';
+  // On light surfaces (e.g. warm cream header/hero), frame the exact golden logo
+  // inside a crisp charcoal plate so its exact color and readability hold;
+  // on dark surfaces (dark mode or charcoal footer), render directly with no plate.
+  const wrapperStyle =
+    variant === 'light'
+      ? ''
+      : variant === 'dark'
+      ? `bg-[#161616] ${badgePadding[size]} shadow-xs`
+      : `bg-[#161616] ${badgePadding[size]} shadow-xs dark:bg-transparent dark:p-0 dark:shadow-none`;
 
-  const textClass =
-    variant === 'dark'
-      ? 'text-[#292929]'
-      : variant === 'light'
-      ? 'text-white'
-      : 'text-[#292929] dark:text-[#FFFBEA]';
+  const assetSrc = showWordmark
+    ? '/assets/corelogix-logo-gold.png'
+    : '/assets/corelogix-symbol-gold.png';
 
   return (
-    <span className={`inline-flex items-center gap-2.5 select-none whitespace-nowrap shrink-0 ${className}`}>
-      {/* Faithful geometric C-wheel/parcel hub mark inspired by the CORELOGIX emblem */}
-      <svg
-        viewBox="0 0 64 64"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        className={`${iconSizes[size]} shrink-0`}
-        aria-hidden="true"
-      >
-        {/* Outer C-frame with sharp geometric terminals */}
-        <path
-          d="M49.5 19.5C45.2 12.6 37.6 8.5 29.2 8.5C16.1 8.5 6.5 18.7 6.5 32C6.5 45.3 16.1 55.5 29.2 55.5C37.8 55.5 45.4 51.2 49.7 44.1"
-          className={strokeClass}
-          strokeWidth="5.5"
-          strokeLinecap="butt"
-        />
-        {/* Top & bottom inward geometric return bars */}
-        <path
-          d="M50.5 18.5L43 22.8M50.5 45.5L43 41.2"
-          className={strokeClass}
-          strokeWidth="4.8"
-          strokeLinecap="square"
-        />
-        {/* Inner modular ring */}
-        <circle
-          cx="29.5"
-          cy="32"
-          r="15.5"
-          className={strokeClass}
-          strokeWidth="3.5"
-          strokeDasharray="18 6"
-        />
-        {/* Radial spokes connecting hub */}
-        <path
-          d="M29.5 16.5V25M29.5 39V47.5M14 32H22.5M36.5 32H45"
-          className={strokeClass}
-          strokeWidth="3.4"
-          strokeLinecap="round"
-        />
-        {/* Central golden hub accent */}
-        <circle
-          cx="29.5"
-          cy="32"
-          r="5"
-          fill="#D8B337"
-          className={strokeClass}
-          strokeWidth="2.5"
-        />
-      </svg>
-
-      {showWordmark && (
-        <span
-          className={`font-display font-extrabold tracking-tight uppercase ${textSizes[size]} ${textClass}`}
-        >
-          CORELOGIX
-        </span>
-      )}
+    <span
+      className={`inline-flex items-center justify-center select-none whitespace-nowrap shrink-0 transition-colors duration-200 ${wrapperStyle} ${className}`}
+    >
+      <img
+        src={assetSrc}
+        alt="CORELOGIX"
+        className={`${heightClasses[size]} w-auto object-contain block`}
+        draggable={false}
+      />
     </span>
   );
 };

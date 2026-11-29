@@ -29,45 +29,57 @@ export const HomePage: React.FC = () => {
       {/* 1 & 2. Hero Section & 3D Smartphone Presentation */}
       <HeroSection onSelectService={handleSelectServiceFromPhone} />
 
-      {/* 3. Brief Introduction to CORELOGIX */}
-      <section className="py-10 sm:py-12 bg-white dark:bg-[#1C1C1C] border-y border-[#292929]/8 dark:border-white/10 transition-colors duration-200">
+      {/* 3. Brief Introduction to CORELOGIX with Official Delivery Specialist Photo */}
+      <section className="py-12 sm:py-16 bg-white dark:bg-[#1C1C1C] border-y border-[#292929]/8 dark:border-white/10 transition-colors duration-200">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl bg-[#FFFBEA] dark:bg-[#242424] border border-[#292929]/10 dark:border-white/10 p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-8 space-y-3">
-              <p className="text-sm font-semibold tracking-wide text-[#9E7C14] dark:text-[#D8B337]">
-                Meet CORELOGIX
-              </p>
-              <h2
-                className="font-display font-extrabold text-[#292929] dark:text-[#FFFBEA] tracking-tight leading-[1.15]"
-                style={{
-                  fontSize: 'clamp(1.65rem, 2.8vw, 2.25rem)',
-                  textWrap: 'balance',
-                }}
-              >
-                Reliable Storage and Logistics for Everyday Life.
-              </h2>
-              <p className="text-base text-[#292929]/80 dark:text-[#FFFBEA]/78 leading-relaxed max-w-[62ch]">
-                CORELOGIX helps students, individuals, and the general public
-                store belongings safely, receive parcels without worry, and
-                arrange dependable pickup and delivery from our base at{' '}
-                <strong className="font-semibold text-[#292929] dark:text-[#FFFBEA]">
-                  {BRAND_INFO.location}
-                </strong>
-              </p>
+          <div className="rounded-3xl bg-[#FFFBEA] dark:bg-[#242424] border border-[#292929]/10 dark:border-white/10 p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="lg:col-span-5">
+              <div className="relative w-full max-w-[380px] mx-auto aspect-square rounded-3xl overflow-hidden border border-[#292929]/10 dark:border-white/15 bg-[#E6E4DF] dark:bg-[#1A1A1A] card-elevated">
+                <img
+                  src="/assets/aistudio/IMG-20261129-WA0017_cac10b91.jpg"
+                  alt="CORELOGIX delivery specialist wearing golden yellow and black uniform holding a CORELOGIX branded package"
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
             </div>
 
-            <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col items-start lg:items-end justify-center gap-3">
-              <Link
-                to="/about"
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#292929] dark:bg-[#D8B337] hover:bg-[#141414] dark:hover:bg-[#e4c043] text-white dark:text-[#161616] font-display font-semibold text-sm transition-colors whitespace-nowrap shrink-0"
-              >
-                About CORELOGIX
-                <ArrowRight className="w-4 h-4 text-[#D8B337] dark:text-[#161616]" />
-              </Link>
-              <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#292929]/70 dark:text-[#FFFBEA]/70">
-                <MapPin className="w-3.5 h-3.5 text-[#9E7C14] dark:text-[#D8B337] shrink-0" />
-                {BRAND_INFO.location}
-              </span>
+            <div className="lg:col-span-7 space-y-5">
+              <div className="space-y-3">
+                <p className="text-sm font-semibold tracking-wide text-[#9E7C14] dark:text-[#D8B337]">
+                  Meet CORELOGIX
+                </p>
+                <h2
+                  className="font-display font-extrabold text-[#292929] dark:text-[#FFFBEA] tracking-tight leading-[1.15]"
+                  style={{
+                    fontSize: 'clamp(1.65rem, 2.8vw, 2.25rem)',
+                    textWrap: 'balance',
+                  }}
+                >
+                  Reliable Storage and Logistics for Everyday Life.
+                </h2>
+                <p className="text-base text-[#292929]/80 dark:text-[#FFFBEA]/78 leading-relaxed max-w-[60ch]">
+                  CORELOGIX helps students, individuals, and the general public
+                  store belongings safely, receive parcels without worry, and
+                  arrange dependable pickup and delivery from our base at{' '}
+                  <strong className="font-semibold text-[#292929] dark:text-[#FFFBEA]">
+                    {BRAND_INFO.location}
+                  </strong>
+                </p>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-4 pt-1">
+                <Link
+                  to="/about"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#292929] dark:bg-[#D8B337] hover:bg-[#141414] dark:hover:bg-[#e4c043] text-white dark:text-[#161616] font-display font-semibold text-sm transition-colors whitespace-nowrap shrink-0"
+                >
+                  About CORELOGIX
+                  <ArrowRight className="w-4 h-4 text-[#D8B337] dark:text-[#161616]" />
+                </Link>
+                <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-[#292929]/70 dark:text-[#FFFBEA]/70">
+                  <MapPin className="w-4 h-4 text-[#9E7C14] dark:text-[#D8B337] shrink-0" />
+                  {BRAND_INFO.location}
+                </span>
+              </div>
             </div>
           </div>
         </div>

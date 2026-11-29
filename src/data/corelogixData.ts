@@ -203,5 +203,6 @@ export const HOW_IT_WORKS_STEPS: StepItem[] = [
 ];
 
 export const LIFESTYLE_PHOTOS = {
+  deliveryWorkerPhoto: '/assets/aistudio/IMG-20261129-WA0017_cac10b91.jpg',
   cleanPackingPhoto: '/assets/aistudio/IMG-20261129-WA0007_2dd1f61d.jpg',
 } as const;

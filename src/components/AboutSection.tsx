@@ -21,29 +21,22 @@ export const AboutSection: React.FC = () => {
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-6 flex flex-col justify-between gap-4"
           >
-            <div className="relative rounded-3xl overflow-hidden bg-[#FFF2B8]/50 border border-[#292929]/10 card-elevated aspect-[4/3] lg:flex-1 group">
+            <div className="relative rounded-3xl overflow-hidden bg-[#E6E4DF] dark:bg-[#242424] border border-[#292929]/10 dark:border-white/15 card-elevated aspect-square group">
               {!imgError ? (
                 <img
-                  src={LIFESTYLE_PHOTOS.cleanPackingPhoto}
-                  alt="Customer smiling while holding a packed cardboard storage box"
-                  referrerPolicy="no-referrer"
+                  src={LIFESTYLE_PHOTOS.deliveryWorkerPhoto}
+                  alt="CORELOGIX delivery worker in golden yellow and charcoal uniform holding a CORELOGIX branded package"
                   onError={() => setImgError(true)}
-                  className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                  className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
               ) : (
-                <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-[#FFFBEA] to-[#FFF2B8]">
-                  <Package className="w-10 h-10 text-[#292929]/60 mb-3" />
-                  <p className="font-display font-bold text-[#292929]">
+                <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-[#FFFBEA] to-[#FFF2B8] dark:from-[#242424] dark:to-[#1C1C1C]">
+                  <Package className="w-10 h-10 text-[#292929]/60 dark:text-[#D8B337] mb-3" />
+                  <p className="font-display font-bold text-[#292929] dark:text-[#FFFBEA]">
                     Organized Storage &amp; Packing
                   </p>
                 </div>
               )}
-
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#292929]/85 via-[#292929]/40 to-transparent p-5 sm:p-6">
-                <p className="text-xs sm:text-sm font-medium text-white/95 leading-snug">
-                  Safe storage, organized packing, and reliable transport for students, individuals, and the general public.
-                </p>
-              </div>
             </div>
 
             {/* Pickup & Delivery Vehicle Slot + 3D Cardboard Box */}
