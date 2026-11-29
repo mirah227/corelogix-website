@@ -43,18 +43,18 @@ export const VehiclePlaceholder: React.FC<VehiclePlaceholderProps> = ({
 
   return (
     <div
-      className={`relative rounded-2xl overflow-hidden bg-gradient-to-br from-[#FFFBEA] via-[#FFF2B8]/65 to-white border border-dashed border-[#292929]/25 flex flex-col items-center justify-center text-center p-5 ${
+      className={`relative rounded-2xl overflow-hidden bg-gradient-to-br from-[#FFFBEA] via-[#FFF2B8]/65 to-white dark:from-[#242424] dark:via-[#2B2616] dark:to-[#1C1C1C] border border-dashed border-[#292929]/25 dark:border-white/20 flex flex-col items-center justify-center text-center p-5 ${
         compact ? 'min-h-[132px]' : 'h-56 w-full'
       } ${className}`}
     >
-      <div className="w-11 h-11 rounded-2xl bg-[#292929] text-[#D8B337] flex items-center justify-center mb-3 shadow-xs">
+      <div className="w-11 h-11 rounded-2xl bg-[#292929] dark:bg-[#D8B337] text-[#D8B337] dark:text-[#161616] flex items-center justify-center mb-3 shadow-xs">
         <Truck className="w-5 h-5" />
       </div>
-      <div className="font-display font-bold text-sm sm:text-base text-[#292929]">
+      <div className="font-display font-bold text-sm sm:text-base text-[#292929] dark:text-[#FFFBEA]">
         Pickup &amp; Delivery
       </div>
-      <div className="mt-1 inline-flex items-center gap-1.5 text-xs text-[#292929]/65">
-        <Camera className="w-3.5 h-3.5 text-[#9E7C14] shrink-0" />
+      <div className="mt-1 inline-flex items-center gap-1.5 text-xs text-[#292929]/65 dark:text-[#FFFBEA]/65">
+        <Camera className="w-3.5 h-3.5 text-[#9E7C14] dark:text-[#D8B337] shrink-0" />
         <span>Vehicle photograph slot</span>
       </div>
     </div>

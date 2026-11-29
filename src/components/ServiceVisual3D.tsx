@@ -13,13 +13,13 @@ export const ServiceVisual3D: React.FC<ServiceVisual3DProps> = ({ serviceId }) =
 
   if (serviceId === 'storage-services') {
     return (
-      <div className="relative h-56 w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#FFF2B8]/80 via-[#FFFBEA] to-white border border-[#292929]/8 flex items-center justify-center">
+      <div className="relative h-56 w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#FFF2B8]/80 via-[#FFFBEA] to-white dark:from-[#2B2616] dark:via-[#222222] dark:to-[#1A1A1A] border border-[#292929]/8 dark:border-white/10 flex items-center justify-center">
         <div
-          className="absolute inset-x-8 bottom-8 h-[2px] bg-[#292929]/12"
+          className="absolute inset-x-8 bottom-8 h-[2px] bg-[#292929]/12 dark:bg-white/15"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-x-12 top-10 h-[1px] bg-[#292929]/8"
+          className="absolute inset-x-12 top-10 h-[1px] bg-[#292929]/8 dark:bg-white/10"
           aria-hidden="true"
         />
         <div className="relative flex items-end justify-center gap-3 pt-4 transition-transform duration-300 group-hover:scale-[1.03]">
@@ -35,8 +35,8 @@ export const ServiceVisual3D: React.FC<ServiceVisual3DProps> = ({ serviceId }) =
             </div>
           </div>
         </div>
-        <div className="absolute top-3.5 right-4 flex items-center gap-1.5 text-[11px] font-semibold text-[#292929]/70">
-          <ShieldCheck className="w-3.5 h-3.5 text-[#9E7C14]" />
+        <div className="absolute top-3.5 right-4 flex items-center gap-1.5 text-[11px] font-semibold text-[#292929]/70 dark:text-[#FFFBEA]/80">
+          <ShieldCheck className="w-3.5 h-3.5 text-[#9E7C14] dark:text-[#D8B337]" />
           <span>Clean &amp; Monitored Space</span>
         </div>
       </div>
@@ -45,7 +45,7 @@ export const ServiceVisual3D: React.FC<ServiceVisual3DProps> = ({ serviceId }) =
 
   if (serviceId === 'package-handling') {
     return (
-      <div className="relative h-56 w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#292929] to-[#1a1a1a] border border-[#292929]/10 flex items-center justify-center px-5">
+      <div className="relative h-56 w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#292929] to-[#1a1a1a] border border-[#292929]/10 dark:border-white/10 flex items-center justify-center px-5">
         <div
           className="absolute inset-0 opacity-35"
           style={{
@@ -84,7 +84,7 @@ export const ServiceVisual3D: React.FC<ServiceVisual3DProps> = ({ serviceId }) =
 
   // moving-assistance (uses clean unbranded packing photo + CORELOGIX 3D box)
   return (
-    <div className="relative h-56 w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#FFF2B8] to-[#FFFBEA] border border-[#292929]/8">
+    <div className="relative h-56 w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#FFF2B8] to-[#FFFBEA] dark:from-[#2B2616] dark:to-[#1C1C1C] border border-[#292929]/8 dark:border-white/10">
       {!imgError ? (
         <img
           src={LIFESTYLE_PHOTOS.cleanPackingPhoto}
@@ -95,7 +95,7 @@ export const ServiceVisual3D: React.FC<ServiceVisual3DProps> = ({ serviceId }) =
         />
       ) : (
         <div className="w-full h-full flex items-center justify-center">
-          <Archive className="w-10 h-10 text-[#292929]/40" />
+          <Archive className="w-10 h-10 text-[#292929]/40 dark:text-[#FFFBEA]/40" />
         </div>
       )}
       <div className="absolute inset-0 bg-gradient-to-t from-[#292929]/60 via-transparent to-transparent" />

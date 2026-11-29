@@ -21,8 +21,23 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('corelogix-theme');
+          if (
+            t === 'dark' ||
+            (!t &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches)
+          ) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-[#FFFBEA] text-[#292929] antialiased selection:bg-[#D8B337]/30 selection:text-[#292929]">
+  <body class="bg-[#FFFBEA] dark:bg-[#141414] text-[#292929] dark:text-[#FFFBEA] antialiased selection:bg-[#D8B337]/30 selection:text-[#292929] dark:selection:text-[#FFFBEA] transition-colors duration-200">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

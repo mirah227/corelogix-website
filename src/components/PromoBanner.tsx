@@ -11,9 +11,9 @@ interface PromoBannerProps {
 
 export const PromoBanner: React.FC<PromoBannerProps> = ({ onGetStarted }) => {
   return (
-    <section className="py-16 sm:py-20 bg-[#FFFBEA]">
+    <section className="py-16 sm:py-20 bg-[#FFFBEA] dark:bg-[#141414] transition-colors duration-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[32px] bg-[#D8B337] px-6 py-12 sm:px-12 sm:py-16 border border-[#292929]/12">
+        <div className="relative overflow-hidden rounded-[32px] bg-[#D8B337] px-6 py-12 sm:px-12 sm:py-16 border border-[#292929]/12 dark:border-[#D8B337]/40">
           <div
             className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full opacity-45"
             style={{

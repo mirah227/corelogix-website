@@ -23,17 +23,17 @@ export const WhyChooseSection: React.FC = () => {
   const [photoError, setPhotoError] = useState(false);
 
   return (
-    <section className="py-20 sm:py-24 bg-white border-y border-[#292929]/8">
+    <section className="py-20 sm:py-24 bg-white dark:bg-[#1C1C1C] border-y border-[#292929]/8 dark:border-white/10 transition-colors duration-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Sticky Editorial Column */}
           <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
             <div className="space-y-3">
-              <p className="text-sm font-semibold tracking-wide text-[#9E7C14]">
+              <p className="text-sm font-semibold tracking-wide text-[#9E7C14] dark:text-[#D8B337]">
                 Why Choose CORELOGIX
               </p>
               <h2
-                className="font-display font-extrabold text-[#292929] tracking-tight leading-[1.12]"
+                className="font-display font-extrabold text-[#292929] dark:text-[#FFFBEA] tracking-tight leading-[1.12]"
                 style={{
                   fontSize: 'clamp(1.85rem, 3.2vw, 2.75rem)',
                   textWrap: 'balance',
@@ -43,14 +43,14 @@ export const WhyChooseSection: React.FC = () => {
               </h2>
             </div>
 
-            <p className="text-base text-[#292929]/75 leading-relaxed">
+            <p className="text-base text-[#292929]/75 dark:text-[#FFFBEA]/75 leading-relaxed">
               Students, individuals, and everyday customers trust CORELOGIX
               because we combine accessible storage space, careful handling,
               and dependable pickup and delivery from start to finish.
             </p>
 
             {/* Lifestyle Visual Proof Card */}
-            <div className="rounded-3xl overflow-hidden bg-[#FFFBEA] border border-[#292929]/10 card-elevated">
+            <div className="rounded-3xl overflow-hidden bg-[#FFFBEA] dark:bg-[#242424] border border-[#292929]/10 dark:border-white/10 card-elevated">
               {!photoError && (
                 <div className="relative aspect-[16/10] w-full overflow-hidden">
                   <img
@@ -66,10 +66,10 @@ export const WhyChooseSection: React.FC = () => {
 
               <div className="p-5 flex items-center justify-between gap-4">
                 <div className="space-y-1">
-                  <div className="font-display font-bold text-base text-[#292929]">
+                  <div className="font-display font-bold text-base text-[#292929] dark:text-[#FFFBEA]">
                     Accessible Location &amp; Pickup &amp; Delivery
                   </div>
-                  <p className="text-xs sm:text-sm text-[#292929]/75 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-[#292929]/75 dark:text-[#FFFBEA]/75 leading-relaxed">
                     Drop off at Pizza Events, Opposite Campus Gate, or book a direct pickup.
                   </p>
                 </div>
@@ -96,21 +96,21 @@ export const WhyChooseSection: React.FC = () => {
                     delay: idx * 0.05,
                     ease: [0.16, 1, 0.3, 1],
                   }}
-                  className={`rounded-2xl p-6 border border-[#292929]/10 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#D8B337] ${
+                  className={`rounded-2xl p-6 border border-[#292929]/10 dark:border-white/10 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#D8B337] ${
                     isFullSpan
-                      ? 'sm:col-span-2 bg-[#FFF2B8]/45'
-                      : 'bg-[#FFFBEA]/75 hover:bg-white'
+                      ? 'sm:col-span-2 bg-[#FFF2B8]/45 dark:bg-[#2B2616]'
+                      : 'bg-[#FFFBEA]/75 dark:bg-[#242424] hover:bg-white dark:hover:bg-[#2A2A2A]'
                   }`}
                 >
                   <div className="flex items-start gap-4">
-                    <div className="w-11 h-11 rounded-xl bg-[#292929] text-[#D8B337] flex items-center justify-center shrink-0">
+                    <div className="w-11 h-11 rounded-xl bg-[#292929] dark:bg-[#D8B337] text-[#D8B337] dark:text-[#161616] flex items-center justify-center shrink-0">
                       <Icon className="w-5 h-5" />
                     </div>
                     <div className="space-y-1.5">
-                      <h3 className="font-display font-bold text-lg text-[#292929]">
+                      <h3 className="font-display font-bold text-lg text-[#292929] dark:text-[#FFFBEA]">
                         {item.title}
                       </h3>
-                      <p className="text-sm text-[#292929]/75 leading-relaxed">
+                      <p className="text-sm text-[#292929]/75 dark:text-[#FFFBEA]/75 leading-relaxed">
                         {item.description}
                       </p>
                     </div>

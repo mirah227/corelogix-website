@@ -11,6 +11,7 @@ import {
   useLocation,
   Navigate,
 } from 'react-router-dom';
+import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
@@ -32,12 +33,13 @@ function ScrollToTop() {
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <ScrollToTop />
-      <div className="min-h-screen flex flex-col bg-[#FFFBEA] text-[#292929]">
-        <Navbar />
+    <ThemeProvider>
+      <BrowserRouter>
+        <ScrollToTop />
+        <div className="min-h-screen flex flex-col bg-[#FFFBEA] dark:bg-[#141414] text-[#292929] dark:text-[#FFFBEA] transition-colors duration-200">
+          <Navbar />
 
-        <main className="flex-1">
+          <main className="flex-1">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutPage />} />
@@ -49,8 +51,9 @@ export default function App() {
           </Routes>
         </main>
 
-        <Footer />
-      </div>
-    </BrowserRouter>
+          <Footer />
+        </div>
+      </BrowserRouter>
+    </ThemeProvider>
   );
 }

@@ -10,7 +10,7 @@ export const AboutSection: React.FC = () => {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <section className="py-20 sm:py-24 bg-white border-y border-[#292929]/8">
+    <section className="py-20 sm:py-24 bg-white dark:bg-[#1C1C1C] border-y border-[#292929]/8 dark:border-white/10 transition-colors duration-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-stretch">
           {/* Left Column: Clean Photography, Vehicle Slot & 3D Package Accent */}
@@ -52,9 +52,9 @@ export const AboutSection: React.FC = () => {
                 <VehiclePlaceholder compact className="h-full" />
               </div>
 
-              <div className="col-span-5 rounded-2xl bg-[#FFFBEA] border border-[#292929]/10 flex flex-col items-center justify-center p-3">
+              <div className="col-span-5 rounded-2xl bg-[#FFFBEA] dark:bg-[#242424] border border-[#292929]/10 dark:border-white/10 flex flex-col items-center justify-center p-3">
                 <Box3D size={56} label="CARE" rotateX={-24} rotateY={-35} />
-                <span className="mt-3 text-[11px] font-semibold text-[#292929]/75 text-center leading-tight">
+                <span className="mt-3 text-[11px] font-semibold text-[#292929]/75 dark:text-[#FFFBEA]/75 text-center leading-tight">
                   Organized Care
                 </span>
               </div>
@@ -70,11 +70,11 @@ export const AboutSection: React.FC = () => {
             className="lg:col-span-6 flex flex-col justify-center space-y-6"
           >
             <div className="space-y-3">
-              <p className="text-sm font-semibold tracking-wide text-[#9E7C14]">
+              <p className="text-sm font-semibold tracking-wide text-[#9E7C14] dark:text-[#D8B337]">
                 About CORELOGIX
               </p>
               <h2
-                className="font-display font-extrabold text-[#292929] tracking-tight leading-[1.12]"
+                className="font-display font-extrabold text-[#292929] dark:text-[#FFFBEA] tracking-tight leading-[1.12]"
                 style={{
                   fontSize: 'clamp(1.85rem, 3.2vw, 2.75rem)',
                   textWrap: 'balance',
@@ -84,7 +84,7 @@ export const AboutSection: React.FC = () => {
               </h2>
             </div>
 
-            <div className="space-y-4 text-base text-[#292929]/80 leading-relaxed">
+            <div className="space-y-4 text-base text-[#292929]/80 dark:text-[#FFFBEA]/78 leading-relaxed">
               <p>
                 Whether you are relocating apartments, travelling out of town,
                 decluttering your space, or a student preparing for a break,
@@ -98,7 +98,7 @@ export const AboutSection: React.FC = () => {
               </p>
               <p>
                 Positioned at{' '}
-                <strong className="font-semibold text-[#292929]">
+                <strong className="font-semibold text-[#292929] dark:text-[#FFFBEA]">
                   {BRAND_INFO.location}
                 </strong>
                 , we handle organized storage, package safekeeping, pickup &amp;
@@ -106,28 +106,28 @@ export const AboutSection: React.FC = () => {
               </p>
             </div>
 
-            <div className="pt-5 border-t border-[#292929]/10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div className="pt-5 border-t border-[#292929]/10 dark:border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
-                <div className="font-display font-bold text-sm text-[#292929]">
+                <div className="font-display font-bold text-sm text-[#292929] dark:text-[#FFFBEA]">
                   We Store It
                 </div>
-                <p className="mt-1 text-xs text-[#292929]/70 leading-relaxed">
+                <p className="mt-1 text-xs text-[#292929]/70 dark:text-[#FFFBEA]/70 leading-relaxed">
                   Clean, organized storage space whenever you need extra room.
                 </p>
               </div>
               <div>
-                <div className="font-display font-bold text-sm text-[#292929]">
+                <div className="font-display font-bold text-sm text-[#292929] dark:text-[#FFFBEA]">
                   We Move It
                 </div>
-                <p className="mt-1 text-xs text-[#292929]/70 leading-relaxed">
+                <p className="mt-1 text-xs text-[#292929]/70 dark:text-[#FFFBEA]/70 leading-relaxed">
                   Direct collection and relocation support scheduled around you.
                 </p>
               </div>
               <div>
-                <div className="font-display font-bold text-sm text-[#292929]">
+                <div className="font-display font-bold text-sm text-[#292929] dark:text-[#FFFBEA]">
                   We Deliver It
                 </div>
-                <p className="mt-1 text-xs text-[#292929]/70 leading-relaxed">
+                <p className="mt-1 text-xs text-[#292929]/70 dark:text-[#FFFBEA]/70 leading-relaxed">
                   Reliable deliveries right back when and where you need them.
                 </p>
               </div>
@@ -136,14 +136,14 @@ export const AboutSection: React.FC = () => {
             <div className="pt-2 flex flex-wrap items-center gap-5">
               <Link
                 to="/services"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#292929] hover:bg-[#141414] text-white font-display font-semibold text-sm transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#292929] dark:bg-[#D8B337] hover:bg-[#141414] dark:hover:bg-[#e4c043] text-white dark:text-[#161616] font-display font-semibold text-sm transition-colors whitespace-nowrap shrink-0"
               >
                 View Our Services
-                <ArrowRight className="w-4 h-4 text-[#D8B337]" />
+                <ArrowRight className="w-4 h-4 text-[#D8B337] dark:text-[#161616]" />
               </Link>
 
-              <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm text-[#292929]/75">
-                <MapPin className="w-4 h-4 text-[#9E7C14] shrink-0" />
+              <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm text-[#292929]/75 dark:text-[#FFFBEA]/75">
+                <MapPin className="w-4 h-4 text-[#9E7C14] dark:text-[#D8B337] shrink-0" />
                 {BRAND_INFO.location}
               </span>
             </div>
